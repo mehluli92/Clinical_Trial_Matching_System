@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+sqlalchemy
+pandas
+pgvector
+requests
+fastembed
+pydantic
+pydantic-settings
+langchain-core
+langchain-community
+openai
+python-multipart
+minio
